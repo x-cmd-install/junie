@@ -32,40 +32,40 @@ Total: **20,755** lines of code across **42** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `4255.1` (2026-11-29)
-- **Last commit**: 2026-11-29
+- **Latest**: `4269.1` (2026-12-01)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 581 · **Forks**: 42 · **Open issues**: 101 · **Contributors**: 18
+- **Stars**: 584 · **Forks**: 42 · **Open issues**: 101 · **Contributors**: 18
 
 ## Totals (cumulative)
 
-- **Releases**: 1200 · **Merged PRs**: 48 · **Open PRs**: 7 · **Closed issues**: 81 · **Open issues**: 20 · **Commits**: 5397
+- **Releases**: 1213 · **Merged PRs**: 48 · **Open PRs**: 9 · **Closed issues**: 81 · **Open issues**: 20 · **Commits**: 5419
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 100 | 3 | 1 | 0 | 14 | 328 |
-| last60d | 2026-10-01 | 100 | 13 | 4 | 4 | 20 | 879 |
-| 90d | 2026-09-01 | 100 | 23 | 6 | 9 | 20 | 1487 |
-| last180d | 2026-06-03 | 100 | 37 | 6 | 32 | 20 | 3588 |
-| 360d | 2025-12-05 | 100 | 47 | 7 | 76 | 20 | 5374 |
-| last720d | 2024-12-10 | 100 | 48 | 7 | 81 | 20 | 5397 |
+| 30d | 2026-11-01 | 100 | 3 | 3 | 0 | 14 | 350 |
+| last60d | 2026-10-02 | 100 | 13 | 6 | 4 | 20 | 901 |
+| 90d | 2026-09-02 | 100 | 23 | 8 | 9 | 20 | 1509 |
+| last180d | 2026-06-04 | 100 | 37 | 8 | 32 | 20 | 3610 |
+| 360d | 2025-12-06 | 100 | 47 | 9 | 76 | 20 | 5396 |
+| last720d | 2024-12-11 | 100 | 48 | 9 | 81 | 20 | 5419 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [junie-nightly-4255.1-linux-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4255.1/junie-nightly-4255.1-linux-aarch64.zip) | 162.9 MiB | `native/linux/arm64` |
-| [junie-nightly-4255.1-linux-amd64.zip](https://github.com/JetBrains/junie/releases/download/4255.1/junie-nightly-4255.1-linux-amd64.zip) | 163.9 MiB | `native/linux/x64` |
-| [junie-nightly-4255.1-macos-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4255.1/junie-nightly-4255.1-macos-aarch64.zip) | 149.0 MiB | `native/darwin/arm64` |
-| [junie-nightly-4255.1-macos-amd64.zip](https://github.com/JetBrains/junie/releases/download/4255.1/junie-nightly-4255.1-macos-amd64.zip) | 152.7 MiB | `native/darwin/x64` |
-| [junie-nightly-4255.1-windows-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4255.1/junie-nightly-4255.1-windows-aarch64.zip) | 122.4 MiB | `native/win/arm64` |
-| [junie-nightly-4255.1-windows-amd64.zip](https://github.com/JetBrains/junie/releases/download/4255.1/junie-nightly-4255.1-windows-amd64.zip) | 124.6 MiB | `native/win/x64` |
-| [junie.sh](https://github.com/JetBrains/junie/releases/download/4255.1/junie.sh) | 1.1 KiB | `other` |
+| [junie-nightly-4269.1-linux-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4269.1/junie-nightly-4269.1-linux-aarch64.zip) | 163.3 MiB | `native/linux/arm64` |
+| [junie-nightly-4269.1-linux-amd64.zip](https://github.com/JetBrains/junie/releases/download/4269.1/junie-nightly-4269.1-linux-amd64.zip) | 164.3 MiB | `native/linux/x64` |
+| [junie-nightly-4269.1-macos-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4269.1/junie-nightly-4269.1-macos-aarch64.zip) | 149.5 MiB | `native/darwin/arm64` |
+| [junie-nightly-4269.1-macos-amd64.zip](https://github.com/JetBrains/junie/releases/download/4269.1/junie-nightly-4269.1-macos-amd64.zip) | 153.1 MiB | `native/darwin/x64` |
+| [junie-nightly-4269.1-windows-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4269.1/junie-nightly-4269.1-windows-aarch64.zip) | 122.8 MiB | `native/win/arm64` |
+| [junie-nightly-4269.1-windows-amd64.zip](https://github.com/JetBrains/junie/releases/download/4269.1/junie-nightly-4269.1-windows-amd64.zip) | 125.0 MiB | `native/win/x64` |
+| [junie.sh](https://github.com/JetBrains/junie/releases/download/4269.1/junie.sh) | 1.1 KiB | `other` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for junie lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:51:19Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:44:08Z._

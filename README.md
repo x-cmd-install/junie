@@ -14,13 +14,13 @@ x install junie
 
 ## Code insight
 
-Total: **20,755** lines of code across **42** files in the top 5 languages.
+Total: **20,849** lines of code across **43** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 7,456 | 0 | 0 | 8 |
-| Sh | 5,798 | 1,685 | 934 | 13 |
-| PowerShell | 3,977 | 606 | 413 | 12 |
+| Json | 7,505 | 0 | 0 | 9 |
+| Sh | 5,816 | 1,684 | 937 | 13 |
+| PowerShell | 4,004 | 606 | 413 | 12 |
 | Python | 3,280 | 351 | 566 | 8 |
 | Batch | 237 | 75 | 36 | 1 |
 
@@ -32,40 +32,40 @@ Total: **20,755** lines of code across **42** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `4269.1` (2026-12-01)
-- **Last commit**: 2026-12-01
+- **Latest**: `4287.1` (2026-12-02)
+- **Last commit**: 2026-12-02
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 584 · **Forks**: 42 · **Open issues**: 101 · **Contributors**: 18
+- **Stars**: 584 · **Forks**: 42 · **Open issues**: 102 · **Contributors**: 18
 
 ## Totals (cumulative)
 
-- **Releases**: 1213 · **Merged PRs**: 48 · **Open PRs**: 9 · **Closed issues**: 81 · **Open issues**: 20 · **Commits**: 5419
+- **Releases**: 1232 · **Merged PRs**: 49 · **Open PRs**: 8 · **Closed issues**: 82 · **Open issues**: 20 · **Commits**: 5459
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 100 | 3 | 3 | 0 | 14 | 350 |
-| last60d | 2026-10-02 | 100 | 13 | 6 | 4 | 20 | 901 |
-| 90d | 2026-09-02 | 100 | 23 | 8 | 9 | 20 | 1509 |
-| last180d | 2026-06-04 | 100 | 37 | 8 | 32 | 20 | 3610 |
-| 360d | 2025-12-06 | 100 | 47 | 9 | 76 | 20 | 5396 |
-| last720d | 2024-12-11 | 100 | 48 | 9 | 81 | 20 | 5419 |
+| 30d | 2026-11-02 | 100 | 4 | 2 | 1 | 14 | 390 |
+| last60d | 2026-10-03 | 100 | 14 | 5 | 5 | 20 | 941 |
+| 90d | 2026-09-03 | 100 | 24 | 7 | 10 | 20 | 1549 |
+| last180d | 2026-06-05 | 100 | 38 | 7 | 33 | 20 | 3650 |
+| 360d | 2025-12-07 | 100 | 48 | 8 | 77 | 20 | 5436 |
+| last720d | 2024-12-12 | 100 | 49 | 8 | 82 | 20 | 5459 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [junie-nightly-4269.1-linux-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4269.1/junie-nightly-4269.1-linux-aarch64.zip) | 163.3 MiB | `native/linux/arm64` |
-| [junie-nightly-4269.1-linux-amd64.zip](https://github.com/JetBrains/junie/releases/download/4269.1/junie-nightly-4269.1-linux-amd64.zip) | 164.3 MiB | `native/linux/x64` |
-| [junie-nightly-4269.1-macos-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4269.1/junie-nightly-4269.1-macos-aarch64.zip) | 149.5 MiB | `native/darwin/arm64` |
-| [junie-nightly-4269.1-macos-amd64.zip](https://github.com/JetBrains/junie/releases/download/4269.1/junie-nightly-4269.1-macos-amd64.zip) | 153.1 MiB | `native/darwin/x64` |
-| [junie-nightly-4269.1-windows-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4269.1/junie-nightly-4269.1-windows-aarch64.zip) | 122.8 MiB | `native/win/arm64` |
-| [junie-nightly-4269.1-windows-amd64.zip](https://github.com/JetBrains/junie/releases/download/4269.1/junie-nightly-4269.1-windows-amd64.zip) | 125.0 MiB | `native/win/x64` |
-| [junie.sh](https://github.com/JetBrains/junie/releases/download/4269.1/junie.sh) | 1.1 KiB | `other` |
+| [junie-nightly-4287.1-linux-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4287.1/junie-nightly-4287.1-linux-aarch64.zip) | 163.8 MiB | `native/linux/arm64` |
+| [junie-nightly-4287.1-linux-amd64.zip](https://github.com/JetBrains/junie/releases/download/4287.1/junie-nightly-4287.1-linux-amd64.zip) | 164.8 MiB | `native/linux/x64` |
+| [junie-nightly-4287.1-macos-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4287.1/junie-nightly-4287.1-macos-aarch64.zip) | 149.9 MiB | `native/darwin/arm64` |
+| [junie-nightly-4287.1-macos-amd64.zip](https://github.com/JetBrains/junie/releases/download/4287.1/junie-nightly-4287.1-macos-amd64.zip) | 153.5 MiB | `native/darwin/x64` |
+| [junie-nightly-4287.1-windows-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4287.1/junie-nightly-4287.1-windows-aarch64.zip) | 123.3 MiB | `native/win/arm64` |
+| [junie-nightly-4287.1-windows-amd64.zip](https://github.com/JetBrains/junie/releases/download/4287.1/junie-nightly-4287.1-windows-amd64.zip) | 125.4 MiB | `native/win/x64` |
+| [junie.sh](https://github.com/JetBrains/junie/releases/download/4287.1/junie.sh) | 1.1 KiB | `other` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for junie lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:44:08Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:18:20Z._

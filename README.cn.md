@@ -32,40 +32,40 @@ x install junie
 
 ## 发布
 
-- **最新版本**: `4311.1` (2026-12-08)
-- **最近提交**: 2026-12-08
+- **最新版本**: `4320.1` (2026-12-09)
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 585 · **Fork**: 43 · **开放 issue**: 102 · **贡献者**: 19
+- **Star**: 585 · **Fork**: 43 · **开放 issue**: 104 · **贡献者**: 19
 
 ## 累计统计
 
-- **发布数**: 1257 · **已合并 PR**: 49 · **开放 PR**: 9 · **已关闭 issue**: 82 · **开放 issue**: 20 · **提交数**: 5497
+- **发布数**: 1267 · **已合并 PR**: 49 · **开放 PR**: 9 · **已关闭 issue**: 82 · **开放 issue**: 22 · **提交数**: 5510
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 100 | 1 | 3 | 1 | 0 | 324 |
-| last60d | 2026-10-09 | 100 | 11 | 6 | 4 | 20 | 855 |
-| 90d | 2026-09-09 | 100 | 24 | 8 | 9 | 20 | 1435 |
-| last180d | 2026-06-11 | 100 | 37 | 8 | 31 | 20 | 3544 |
-| 360d | 2025-12-13 | 100 | 48 | 9 | 76 | 20 | 5474 |
-| last720d | 2024-12-18 | 100 | 49 | 9 | 82 | 20 | 5497 |
+| 30d | 2026-11-09 | 100 | 1 | 3 | 1 | 2 | 337 |
+| last60d | 2026-10-10 | 100 | 11 | 6 | 4 | 22 | 868 |
+| 90d | 2026-09-10 | 100 | 24 | 8 | 9 | 22 | 1448 |
+| last180d | 2026-06-12 | 100 | 34 | 8 | 31 | 22 | 3557 |
+| 360d | 2025-12-14 | 100 | 48 | 9 | 76 | 22 | 5487 |
+| last720d | 2024-12-19 | 100 | 49 | 9 | 82 | 22 | 5510 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [junie-nightly-4311.1-linux-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4311.1/junie-nightly-4311.1-linux-aarch64.zip) | 164.4 MiB | `native/linux/arm64` |
-| [junie-nightly-4311.1-linux-amd64.zip](https://github.com/JetBrains/junie/releases/download/4311.1/junie-nightly-4311.1-linux-amd64.zip) | 165.4 MiB | `native/linux/x64` |
-| [junie-nightly-4311.1-macos-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4311.1/junie-nightly-4311.1-macos-aarch64.zip) | 150.4 MiB | `native/darwin/arm64` |
-| [junie-nightly-4311.1-macos-amd64.zip](https://github.com/JetBrains/junie/releases/download/4311.1/junie-nightly-4311.1-macos-amd64.zip) | 154.2 MiB | `native/darwin/x64` |
-| [junie-nightly-4311.1-windows-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4311.1/junie-nightly-4311.1-windows-aarch64.zip) | 123.9 MiB | `native/win/arm64` |
-| [junie-nightly-4311.1-windows-amd64.zip](https://github.com/JetBrains/junie/releases/download/4311.1/junie-nightly-4311.1-windows-amd64.zip) | 126.1 MiB | `native/win/x64` |
-| [junie.sh](https://github.com/JetBrains/junie/releases/download/4311.1/junie.sh) | 1.1 KiB | `other` |
+| [junie-nightly-4320.1-linux-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4320.1/junie-nightly-4320.1-linux-aarch64.zip) | 164.7 MiB | `native/linux/arm64` |
+| [junie-nightly-4320.1-linux-amd64.zip](https://github.com/JetBrains/junie/releases/download/4320.1/junie-nightly-4320.1-linux-amd64.zip) | 165.7 MiB | `native/linux/x64` |
+| [junie-nightly-4320.1-macos-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4320.1/junie-nightly-4320.1-macos-aarch64.zip) | 150.9 MiB | `native/darwin/arm64` |
+| [junie-nightly-4320.1-macos-amd64.zip](https://github.com/JetBrains/junie/releases/download/4320.1/junie-nightly-4320.1-macos-amd64.zip) | 154.5 MiB | `native/darwin/x64` |
+| [junie-nightly-4320.1-windows-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4320.1/junie-nightly-4320.1-windows-aarch64.zip) | 124.2 MiB | `native/win/arm64` |
+| [junie-nightly-4320.1-windows-amd64.zip](https://github.com/JetBrains/junie/releases/download/4320.1/junie-nightly-4320.1-windows-amd64.zip) | 126.4 MiB | `native/win/x64` |
+| [junie.sh](https://github.com/JetBrains/junie/releases/download/4320.1/junie.sh) | 1.1 KiB | `other` |
 
 ## 改进这些数据
 
@@ -76,4 +76,4 @@ junie 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T10:44:07Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T10:58:40Z._

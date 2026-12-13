@@ -33,7 +33,7 @@ Total: **23,078** lines of code across **44** files in the top 5 languages.
 ## Release
 
 - **Latest**: `4338.1` (2026-12-12)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 - **Assets in release**: 7
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **23,078** lines of code across **44** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 1283 · **Merged PRs**: 50 · **Open PRs**: 10 · **Closed issues**: 81 · **Open issues**: 23 · **Commits**: 5543
+- **Releases**: 1283 · **Merged PRs**: 50 · **Open PRs**: 10 · **Closed issues**: 81 · **Open issues**: 23 · **Commits**: 5545
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 100 | 2 | 4 | 1 | 3 | 370 |
-| last60d | 2026-10-13 | 100 | 12 | 7 | 4 | 23 | 901 |
-| 90d | 2026-09-13 | 100 | 25 | 8 | 7 | 23 | 1481 |
-| last180d | 2026-06-15 | 100 | 33 | 9 | 29 | 23 | 3590 |
-| 360d | 2025-12-17 | 100 | 49 | 10 | 75 | 23 | 5520 |
-| last720d | 2024-12-22 | 100 | 50 | 10 | 81 | 23 | 5543 |
+| 30d | 2026-11-13 | 100 | 2 | 4 | 1 | 3 | 279 |
+| last60d | 2026-10-14 | 100 | 12 | 7 | 4 | 23 | 759 |
+| 90d | 2026-09-14 | 100 | 25 | 8 | 7 | 23 | 1329 |
+| last180d | 2026-06-16 | 100 | 33 | 9 | 29 | 23 | 3450 |
+| 360d | 2025-12-18 | 100 | 49 | 10 | 75 | 23 | 5515 |
+| last720d | 2024-12-23 | 100 | 50 | 10 | 81 | 23 | 5545 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for junie lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:35:07Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:03:09Z._

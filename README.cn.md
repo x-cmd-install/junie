@@ -14,13 +14,13 @@ x install junie
 
 ## 代码洞察
 
-合计: **21,405** 行代码（覆盖前 5 种语言、共 **49** 个文件）。
+合计: **21,413** 行代码（覆盖前 5 种语言、共 **49** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Json | 7,788 | 0 | 0 | 12 |
-| Sh | 5,953 | 1,680 | 945 | 15 |
-| PowerShell | 4,140 | 611 | 425 | 13 |
+| Sh | 5,954 | 1,683 | 945 | 15 |
+| PowerShell | 4,147 | 617 | 426 | 13 |
 | Python | 3,280 | 351 | 566 | 8 |
 | Batch | 237 | 75 | 36 | 1 |
 
@@ -32,40 +32,40 @@ x install junie
 
 ## 发布
 
-- **最新版本**: `4327.5` (2026-12-15)
-- **最近提交**: 2026-12-16
+- **最新版本**: `4378.1` (2026-12-17)
+- **最近提交**: 2026-12-17
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 589 · **Fork**: 43 · **开放 issue**: 105 · **贡献者**: 19
+- **Star**: 590 · **Fork**: 43 · **开放 issue**: 106 · **贡献者**: 19
 
 ## 累计统计
 
-- **发布数**: 1292 · **已合并 PR**: 55 · **开放 PR**: 10 · **已关闭 issue**: 81 · **开放 issue**: 24 · **提交数**: 5583
+- **发布数**: 1296 · **已合并 PR**: 56 · **开放 PR**: 10 · **已关闭 issue**: 81 · **开放 issue**: 25 · **提交数**: 5593
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 100 | 7 | 4 | 1 | 4 | 317 |
-| last60d | 2026-10-18 | 100 | 17 | 6 | 3 | 22 | 797 |
-| 90d | 2026-09-18 | 100 | 23 | 8 | 7 | 24 | 1367 |
-| last180d | 2026-06-20 | 100 | 37 | 9 | 25 | 24 | 3488 |
-| 360d | 2025-12-22 | 100 | 54 | 10 | 75 | 24 | 5553 |
-| last720d | 2024-12-27 | 100 | 55 | 10 | 81 | 24 | 5583 |
+| 30d | 2026-11-18 | 100 | 8 | 4 | 1 | 5 | 327 |
+| last60d | 2026-10-19 | 100 | 18 | 5 | 2 | 22 | 807 |
+| 90d | 2026-09-19 | 100 | 24 | 8 | 7 | 25 | 1377 |
+| last180d | 2026-06-21 | 100 | 38 | 9 | 25 | 25 | 3498 |
+| 360d | 2025-12-23 | 100 | 55 | 10 | 75 | 25 | 5563 |
+| last720d | 2024-12-28 | 100 | 56 | 10 | 81 | 25 | 5593 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [junie-eap-4327.5-linux-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4327.5/junie-eap-4327.5-linux-aarch64.zip) | 163.8 MiB | `native/linux/arm64` |
-| [junie-eap-4327.5-linux-amd64.zip](https://github.com/JetBrains/junie/releases/download/4327.5/junie-eap-4327.5-linux-amd64.zip) | 164.8 MiB | `native/linux/x64` |
-| [junie-eap-4327.5-macos-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4327.5/junie-eap-4327.5-macos-aarch64.zip) | 150.0 MiB | `native/darwin/arm64` |
-| [junie-eap-4327.5-macos-amd64.zip](https://github.com/JetBrains/junie/releases/download/4327.5/junie-eap-4327.5-macos-amd64.zip) | 153.6 MiB | `native/darwin/x64` |
-| [junie-eap-4327.5-windows-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4327.5/junie-eap-4327.5-windows-aarch64.zip) | 123.3 MiB | `native/win/arm64` |
-| [junie-eap-4327.5-windows-amd64.zip](https://github.com/JetBrains/junie/releases/download/4327.5/junie-eap-4327.5-windows-amd64.zip) | 125.5 MiB | `native/win/x64` |
-| [junie.sh](https://github.com/JetBrains/junie/releases/download/4327.5/junie.sh) | 1.1 KiB | `other` |
+| [junie-nightly-4378.1-linux-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4378.1/junie-nightly-4378.1-linux-aarch64.zip) | 163.9 MiB | `native/linux/arm64` |
+| [junie-nightly-4378.1-linux-amd64.zip](https://github.com/JetBrains/junie/releases/download/4378.1/junie-nightly-4378.1-linux-amd64.zip) | 164.9 MiB | `native/linux/x64` |
+| [junie-nightly-4378.1-macos-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4378.1/junie-nightly-4378.1-macos-aarch64.zip) | 150.1 MiB | `native/darwin/arm64` |
+| [junie-nightly-4378.1-macos-amd64.zip](https://github.com/JetBrains/junie/releases/download/4378.1/junie-nightly-4378.1-macos-amd64.zip) | 153.7 MiB | `native/darwin/x64` |
+| [junie-nightly-4378.1-windows-aarch64.zip](https://github.com/JetBrains/junie/releases/download/4378.1/junie-nightly-4378.1-windows-aarch64.zip) | 123.4 MiB | `native/win/arm64` |
+| [junie-nightly-4378.1-windows-amd64.zip](https://github.com/JetBrains/junie/releases/download/4378.1/junie-nightly-4378.1-windows-amd64.zip) | 125.6 MiB | `native/win/x64` |
+| [junie.sh](https://github.com/JetBrains/junie/releases/download/4378.1/junie.sh) | 1.1 KiB | `other` |
 
 ## 改进这些数据
 
@@ -76,4 +76,4 @@ junie 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T05:37:49Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T04:58:17Z._

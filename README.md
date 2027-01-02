@@ -48,12 +48,12 @@ Total: **21,421** lines of code across **49** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 100 | 7 | 2 | 1 | 12 | 175 |
-| last60d | 2026-11-02 | 100 | 11 | 4 | 2 | 26 | 618 |
-| 90d | 2026-10-03 | 100 | 21 | 7 | 6 | 32 | 1185 |
-| last180d | 2026-07-05 | 100 | 36 | 9 | 22 | 32 | 3302 |
-| 360d | 2026-01-06 | 100 | 55 | 9 | 75 | 32 | 5608 |
-| last720d | 2025-01-11 | 100 | 56 | 9 | 82 | 32 | 5640 |
+| 30d | 2026-12-03 | 89 | 7 | 2 | 1 | 12 | 175 |
+| last60d | 2026-11-03 | 100 | 11 | 4 | 2 | 26 | 618 |
+| 90d | 2026-10-04 | 100 | 21 | 7 | 6 | 32 | 1185 |
+| last180d | 2026-07-06 | 100 | 36 | 9 | 22 | 32 | 3302 |
+| 360d | 2026-01-07 | 100 | 55 | 9 | 75 | 32 | 5608 |
+| last720d | 2025-01-12 | 100 | 56 | 9 | 82 | 32 | 5640 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for junie lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:25:51Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:48:26Z._
